@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f8ff;
+}
+
+.container {
+    background-color: #a9a9a9;
+    border: 2px solid red;
+    padding: 20px 40px;
+    width: 450px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    color: #4169e1;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    width: 100px;
+    color: #333;
+}
+
+.form-group input[type="number"],
+.form-group input[type="text"],
+.form-group select {
+    flex: 1;
+    padding: 5px;
+    font-size: 16px;
+}
+
+.form-group input[readonly] {
+    background-color: #e9ecef;
+    outline: none;
+}
+
+#result {
+    color: red;
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.buttons button {
+    padding: 8px 20px;
+    font-size: 16px;
+    margin: 0 10px;
+    cursor: pointer;
+}
